@@ -1,0 +1,10 @@
+{
+  "name": "LimboAuth",
+  "repo": "BMS-LimboAuth",
+  "live": false,
+  "artifact": null,
+  "source_root": "G:\\Github Repos\\LimboAuth",
+  "upstream_remote": "https://github.com/Elytrium/LimboAuth.git",
+  "source_files": [],
+  "scope": "Local Minecraft fork/build source snapshot; upstream licenses retained; no rebuild performed"
+}
